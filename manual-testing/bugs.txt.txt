@@ -1,0 +1,12 @@
+Bug Title: Login button not working
+
+Steps:
+1. Enter username
+2. Enter password
+3. Click login
+
+Expected:
+Login should work
+
+Actual:
+Nothing happens

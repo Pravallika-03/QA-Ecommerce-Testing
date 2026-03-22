@@ -1,0 +1,10 @@
+Test Case 1: Valid Login
+
+Steps:
+1. Open https://www.saucedemo.com/
+2. Enter username: standard_user
+3. Enter password: secret_sauce
+4. Click login
+
+Expected Result:
+Login successful (user goes to inventory page)
